@@ -1,0 +1,23 @@
+5638cbcac000-5638cbcad000 r--p 00000000 08:04 54419368                   /home/viren/Projects/ELF_investigation/P2/memory_test
+5638cbcad000-5638cbcae000 r-xp 00001000 08:04 54419368                   /home/viren/Projects/ELF_investigation/P2/memory_test
+5638cbcae000-5638cbcaf000 r--p 00002000 08:04 54419368                   /home/viren/Projects/ELF_investigation/P2/memory_test
+5638cbcaf000-5638cbcb0000 r--p 00002000 08:04 54419368                   /home/viren/Projects/ELF_investigation/P2/memory_test
+5638cbcb0000-5638cbcb1000 rw-p 00003000 08:04 54419368                   /home/viren/Projects/ELF_investigation/P2/memory_test
+5638f3733000-5638f3754000 rw-p 00000000 00:00 0                          [heap]
+7f072bfee000-7f072bff1000 rw-p 00000000 00:00 0 
+7f072bff1000-7f072c019000 r--p 00000000 08:02 2241602                    /usr/lib/x86_64-linux-gnu/libc.so.6
+7f072c019000-7f072c17c000 r-xp 00028000 08:02 2241602                    /usr/lib/x86_64-linux-gnu/libc.so.6
+7f072c17c000-7f072c1d2000 r--p 0018b000 08:02 2241602                    /usr/lib/x86_64-linux-gnu/libc.so.6
+7f072c1d2000-7f072c1d6000 r--p 001e0000 08:02 2241602                    /usr/lib/x86_64-linux-gnu/libc.so.6
+7f072c1d6000-7f072c1d8000 rw-p 001e4000 08:02 2241602                    /usr/lib/x86_64-linux-gnu/libc.so.6
+7f072c1d8000-7f072c1e5000 rw-p 00000000 00:00 0 
+7f072c208000-7f072c20a000 rw-p 00000000 00:00 0 
+7f072c20a000-7f072c20e000 r--p 00000000 00:00 0                          [vvar]
+7f072c20e000-7f072c210000 r-xp 00000000 00:00 0                          [vdso]
+7f072c210000-7f072c211000 r--p 00000000 08:02 2241599                    /usr/lib/x86_64-linux-gnu/ld-linux-x86-64.so.2
+7f072c211000-7f072c239000 r-xp 00001000 08:02 2241599                    /usr/lib/x86_64-linux-gnu/ld-linux-x86-64.so.2
+7f072c239000-7f072c244000 r--p 00029000 08:02 2241599                    /usr/lib/x86_64-linux-gnu/ld-linux-x86-64.so.2
+7f072c244000-7f072c246000 r--p 00034000 08:02 2241599                    /usr/lib/x86_64-linux-gnu/ld-linux-x86-64.so.2
+7f072c246000-7f072c247000 rw-p 00036000 08:02 2241599                    /usr/lib/x86_64-linux-gnu/ld-linux-x86-64.so.2
+7f072c247000-7f072c248000 rw-p 00000000 00:00 0 
+7ffd56d3a000-7ffd56d5c000 rw-p 00000000 00:00 0                          [stack]

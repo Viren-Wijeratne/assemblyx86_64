@@ -1,0 +1,121 @@
+/lib64/ld-linux-x86-64.so.2
+free
+getchar
+getpid
+malloc
+__libc_start_main
+__cxa_finalize
+printf
+libc.so.6
+GLIBC_2.34
+GLIBC_2.2.5
+_ITM_deregisterTMCloneTable
+__gmon_start__
+_ITM_registerTMCloneTable
+PTE1
+u+UH
+PID: %d
+main           %p
+global_init:   %p
+global_uninit: %p
+local_static:  %p
+local:         %p
+heap:          %p
+;*3$"
+GCC: (Debian 14.2.0-19) 14.2.0
+long long int
+short unsigned int
+getpid
+global_init
+main
+free
+long long unsigned int
+GNU C17 14.2.0 -mtune=generic -march=x86-64 -g -O0 -fasynchronous-unwind-tables
+heap
+unsigned char
+local_static
+local
+printf
+short int
+__pid_t
+global_uninit
+malloc
+getchar
+memory_test.c
+/home/viren/Projects/ELF_investigation/P2
+/usr/include
+/usr/include/x86_64-linux-gnu/bits
+stdio.h
+unistd.h
+stdlib.h
+types.h
+Scrt1.o
+__abi_tag
+crtstuff.c
+deregister_tm_clones
+__do_global_dtors_aux
+completed.0
+__do_global_dtors_aux_fini_array_entry
+frame_dummy
+__frame_dummy_init_array_entry
+memory_test.c
+local_static.0
+__FRAME_END__
+_DYNAMIC
+__GNU_EH_FRAME_HDR
+_GLOBAL_OFFSET_TABLE_
+free@GLIBC_2.2.5
+__libc_start_main@GLIBC_2.34
+_ITM_deregisterTMCloneTable
+global_uninit
+getpid@GLIBC_2.2.5
+_edata
+_fini
+printf@GLIBC_2.2.5
+global_init
+__data_start
+getchar@GLIBC_2.2.5
+__gmon_start__
+__dso_handle
+_IO_stdin_used
+malloc@GLIBC_2.2.5
+_end
+__bss_start
+main
+__TMC_END__
+_ITM_registerTMCloneTable
+__cxa_finalize@GLIBC_2.2.5
+.symtab
+.strtab
+.shstrtab
+.note.gnu.property
+.note.gnu.build-id
+.interp
+.gnu.hash
+.dynsym
+.dynstr
+.gnu.version
+.gnu.version_r
+.rela.dyn
+.rela.plt
+.init
+.plt.got
+.text
+.fini
+.rodata
+.eh_frame_hdr
+.eh_frame
+.note.ABI-tag
+.init_array
+.fini_array
+.dynamic
+.got.plt
+.data
+.bss
+.comment
+.debug_aranges
+.debug_info
+.debug_abbrev
+.debug_line
+.debug_str
+.debug_line_str

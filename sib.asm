@@ -1,0 +1,1 @@
+MOV EAX, [EBX + ECX*4 + 16]
