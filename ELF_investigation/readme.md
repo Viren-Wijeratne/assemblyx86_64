@@ -1,6 +1,6 @@
 # Notes on dissecting an ELF file
 # ELF file Layout - Refer to readelf_all.txt for a full view of the the elf file
-- The content discussed below will be from different sections of the readelf_all file
+- The content discussed below will be from different sections of the readelf_all file, sample files can be found in the P1 and P2 directories
 
 
 # ELF Header
